@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Paginação</title>
+
+  <style>
+    .paginacao {
+      list-style: none;
+      display: flex;
+      gap: 5px;
+      padding: 0;
+    }
+
+    .paginacao li a {
+      display: block;
+      padding: 8px 12px;
+      text-decoration: none;
+      border: 1px solid #ccc;
+      color: #007bff;
+      border-radius: 4px;
+    }
+
+    .paginacao li a:hover {
+      background-color: #e9ecef;
+    }
+
+    .paginacao li.ativo a {
+      background-color: #007bff;
+      color: white;
+      border-color: #007bff;
+    }
+
+    .paginacao li:first-child a,
+    .paginacao li:last-child a {
+      font-weight: bold;
+    }
+
+    .paginacao {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  padding: 0;
+   }
+  </style>
+
+</head>
+<body>
+
+  <ul class="paginacao">
+    <li><a href="#">&laquo;</a></li>
+    <li><a href="#">1</a></li>
+    <li class="ativo"><a href="#">2</a></li>
+    <li><a href="#">3</a></li>
+    <li><a href="#">&raquo;</a></li>
+  </ul>
+
+</body>
+</html>
